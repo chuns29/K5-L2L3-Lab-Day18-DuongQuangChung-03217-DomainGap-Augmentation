@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm lật ngang xác suất 0.5 vào thu2 để giảm phụ thuộc hướng xe và người, kỳ vọng AP50 thật tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 467,
+  "labels": "b8ef01150e5b",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 10,
+        "fp": 4,
+        "ap50": 56.7,
+        "recall": 34.5,
+        "precision": 71.4
+      },
+      "car": {
+        "support": 106,
+        "tp": 63,
+        "fp": 15,
+        "ap50": 67.7,
+        "recall": 59.4,
+        "precision": 80.8
+      },
+      "all": {
+        "support": 135,
+        "tp": 73,
+        "fp": 19,
+        "ap50": 62.2,
+        "recall": 54.1,
+        "precision": 79.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

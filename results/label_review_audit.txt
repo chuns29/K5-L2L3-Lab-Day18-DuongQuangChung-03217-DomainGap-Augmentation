@@ -1,0 +1,616 @@
+{
+  "status": "AI-assisted proposals; student visual verification required",
+  "changes": [
+    {
+      "image": "r011.jpg",
+      "action": "remove",
+      "index": 9,
+      "old": [
+        288.0,
+        139.0,
+        302.0,
+        176.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r015.jpg",
+      "action": "adjust",
+      "index": 0,
+      "old": [
+        313.0,
+        140.0,
+        464.0,
+        256.0
+      ],
+      "new": [
+        314,
+        140,
+        435,
+        256
+      ]
+    },
+    {
+      "image": "r015.jpg",
+      "action": "adjust",
+      "index": 1,
+      "old": [
+        272.0,
+        156.0,
+        334.0,
+        210.0
+      ],
+      "new": [
+        273,
+        157,
+        326,
+        209
+      ]
+    },
+    {
+      "image": "r018.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        66.0,
+        151.0,
+        77.0,
+        171.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r019.jpg",
+      "action": "remove",
+      "index": 9,
+      "old": [
+        0.0,
+        274.0,
+        182.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r028.jpg",
+      "action": "adjust",
+      "index": 2,
+      "old": [
+        340.0,
+        140.0,
+        448.0,
+        191.0
+      ],
+      "new": [
+        341,
+        142,
+        423,
+        192
+      ]
+    },
+    {
+      "image": "r028.jpg",
+      "action": "adjust",
+      "index": 6,
+      "old": [
+        252.0,
+        148.0,
+        326.0,
+        176.0
+      ],
+      "new": [
+        252,
+        147,
+        280,
+        176
+      ]
+    },
+    {
+      "image": "r028.jpg",
+      "action": "remove",
+      "index": 9,
+      "old": [
+        0.0,
+        142.0,
+        27.0,
+        173.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r028.jpg",
+      "action": "remove",
+      "index": 12,
+      "old": [
+        15.0,
+        143.0,
+        27.0,
+        173.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r028.jpg",
+      "action": "remove",
+      "index": 15,
+      "old": [
+        28.0,
+        144.0,
+        42.0,
+        173.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r030.jpg",
+      "action": "remove",
+      "index": 1,
+      "old": [
+        341.0,
+        150.0,
+        351.0,
+        169.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r030.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        3.0,
+        273.0,
+        228.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r032.jpg",
+      "action": "adjust",
+      "index": 7,
+      "old": [
+        408.0,
+        142.0,
+        471.0,
+        162.0
+      ],
+      "new": [
+        438,
+        143,
+        471,
+        162
+      ]
+    },
+    {
+      "image": "r045.jpg",
+      "action": "remove",
+      "index": 7,
+      "old": [
+        171.0,
+        268.0,
+        427.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r047.jpg",
+      "action": "remove",
+      "index": 5,
+      "old": [
+        76.0,
+        269.0,
+        344.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r047.jpg",
+      "action": "remove",
+      "index": 6,
+      "old": [
+        0.0,
+        269.0,
+        243.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r049.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        63.0,
+        269.0,
+        330.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r050.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        29.0,
+        269.0,
+        295.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r050.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        171.0,
+        269.0,
+        438.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r053.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        122.0,
+        270.0,
+        391.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r053.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        29.0,
+        270.0,
+        296.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r054.jpg",
+      "action": "remove",
+      "index": 4,
+      "old": [
+        212.0,
+        269.0,
+        419.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r054.jpg",
+      "action": "remove",
+      "index": 5,
+      "old": [
+        61.0,
+        268.0,
+        296.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r056.jpg",
+      "action": "remove",
+      "index": 1,
+      "old": [
+        3.0,
+        270.0,
+        253.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r056.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        87.0,
+        269.0,
+        356.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r058.jpg",
+      "action": "remove",
+      "index": 6,
+      "old": [
+        51.0,
+        271.0,
+        320.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r058.jpg",
+      "action": "remove",
+      "index": 7,
+      "old": [
+        161.0,
+        271.0,
+        427.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r058.jpg",
+      "action": "remove",
+      "index": 8,
+      "old": [
+        160.0,
+        140.0,
+        177.0,
+        149.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r058.jpg",
+      "action": "add",
+      "label": "person",
+      "new": [
+        326,
+        128,
+        342,
+        164
+      ]
+    },
+    {
+      "image": "r058.jpg",
+      "action": "add",
+      "label": "person",
+      "new": [
+        369,
+        137,
+        383,
+        166
+      ]
+    },
+    {
+      "image": "r060.jpg",
+      "action": "remove",
+      "index": 1,
+      "old": [
+        40.0,
+        268.0,
+        308.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r061.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        42.0,
+        270.0,
+        304.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r061.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        147.0,
+        269.0,
+        411.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r062.jpg",
+      "action": "adjust",
+      "index": 1,
+      "old": [
+        418.0,
+        147.0,
+        480.0,
+        156.0
+      ],
+      "new": [
+        418,
+        147,
+        480,
+        164
+      ]
+    },
+    {
+      "image": "r062.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        40.0,
+        267.0,
+        307.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r062.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        160.0,
+        266.0,
+        426.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r064.jpg",
+      "action": "remove",
+      "index": 6,
+      "old": [
+        47.0,
+        268.0,
+        308.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r064.jpg",
+      "action": "remove",
+      "index": 7,
+      "old": [
+        172.0,
+        268.0,
+        438.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r066.jpg",
+      "action": "remove",
+      "index": 2,
+      "old": [
+        76.0,
+        268.0,
+        342.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r066.jpg",
+      "action": "remove",
+      "index": 3,
+      "old": [
+        1.0,
+        268.0,
+        244.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r067.jpg",
+      "action": "remove",
+      "index": 5,
+      "old": [
+        160.0,
+        268.0,
+        426.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r067.jpg",
+      "action": "remove",
+      "index": 6,
+      "old": [
+        64.0,
+        268.0,
+        330.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r067.jpg",
+      "action": "remove",
+      "index": 7,
+      "old": [
+        345.0,
+        136.0,
+        368.0,
+        154.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r068.jpg",
+      "action": "remove",
+      "index": 9,
+      "old": [
+        70.0,
+        269.0,
+        312.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r068.jpg",
+      "action": "remove",
+      "index": 10,
+      "old": [
+        214.0,
+        270.0,
+        419.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r069.jpg",
+      "action": "remove",
+      "index": 12,
+      "old": [
+        126.0,
+        268.0,
+        390.0,
+        300.0
+      ],
+      "reason": "camera hood"
+    },
+    {
+      "image": "r077.jpg",
+      "action": "remove",
+      "index": 5,
+      "old": [
+        454.0,
+        132.0,
+        480.0,
+        175.0
+      ],
+      "reason": "visual review"
+    },
+    {
+      "image": "r077.jpg",
+      "action": "remove",
+      "index": 6,
+      "old": [
+        227.0,
+        124.0,
+        287.0,
+        173.0
+      ],
+      "reason": "visual review"
+    }
+  ],
+  "review_cautions": [
+    "r011.jpg: person near bicycles on right; verify riding versus standing.",
+    "r012.jpg, r021.jpg, r031.jpg, r032.jpg: dark objects and distant pedestrians.",
+    "r028.jpg: parked vehicles overlap; verify visible bounds.",
+    "r058.jpg: verify added pedestrian bounds and people at right curb.",
+    "All 54 images: verify small objects and remaining prelabels before submission."
+  ]
+}

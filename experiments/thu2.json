@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 để tăng tỷ trọng ảnh thật, giả thuyết AP50 thật sẽ cao hơn thu1.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
